@@ -1,0 +1,7 @@
+{
+  "name": "OMRCalc: The Intelligent Calculator",
+  "description": "A high-performance calculator combining traditional scientific computing with advanced AI reasoning for complex word problems and step-by-step explanations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
